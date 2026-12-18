@@ -1,0 +1,226 @@
+[
+[
+"El favorito",
+[
+[
+"Sus hermanos lo vendieron como esclavo.",
+"hook_sold"
+],
+[
+"Trece años después... estaban de rodillas delante de él.",
+"hook_bow"
+],
+[
+"Esta es la historia de José.",
+"title"
+],
+[
+"José tenía diecisiete años, y sus hermanos lo odiaban.",
+"brothers_glare"
+],
+[
+"Su papá, Jacob, lo amaba más que a todos, y le regaló una túnica de colores.",
+"coat"
+],
+[
+"Una noche, José soñó que los manojos de trigo de sus hermanos se inclinaban ante el suyo.",
+"dream_sheaves"
+],
+[
+"Y otra noche, que el sol, la luna y once estrellas se inclinaban ante él.",
+"dream_stars"
+],
+[
+"Cuando lo contó, sus hermanos lo odiaron todavía más.",
+"brothers_glare2"
+],
+[
+"Un día, Jacob lo mandó a ver a sus hermanos, que cuidaban las ovejas lejos de casa.",
+"walk_field"
+],
+[
+"Cuando lo vieron venir, dijeron: ahí viene el soñador. Matémoslo.",
+"plot"
+],
+[
+"Rubén los frenó. Le sacaron la túnica, y lo tiraron a un pozo vacío.",
+"pit"
+],
+[
+"Pasó una caravana rumbo a Egipto, y Judá dijo: ¿qué ganamos con matarlo? Vendámoslo.",
+"caravan"
+],
+[
+"Lo vendieron por veinte piezas de plata.",
+"silver"
+],
+[
+"Mancharon la túnica con sangre de un cabrito, y se la mostraron a su papá.",
+"bloody_coat"
+],
+[
+"Jacob lloró a su hijo... creyendo que estaba muerto.",
+"jacob_weeps"
+]
+]
+],
+[
+"Esclavo y preso",
+[
+[
+"En Egipto, José fue vendido a Potifar, un capitán del faraón.",
+"egypt_market"
+],
+[
+"Y la Biblia repite una frase en toda esta historia: el Señor estaba con José.",
+"with_god"
+],
+[
+"Todo lo que hacía prosperaba, y Potifar lo puso a cargo de toda su casa.",
+"steward"
+],
+[
+"Pero la esposa de Potifar puso los ojos en él. Día tras día lo buscaba.",
+"wife"
+],
+[
+"Y José le decía que no: ¿Cómo, pues, haría yo este grande mal, y pecaría contra Dios?",
+"refuse"
+],
+[
+"Un día ella lo agarró de la ropa. José salió corriendo, y ella se quedó con su ropa en la mano.",
+"flee"
+],
+[
+"Lo acusó de mentira. Y José, que había hecho lo correcto, terminó en la cárcel.",
+"prison"
+],
+[
+"Fue fiel... y le fue peor.",
+"prison_dark"
+],
+[
+"Pero aun en la cárcel, el Señor estaba con José.",
+"prison_light"
+]
+]
+],
+[
+"Los sueños del faraón",
+[
+[
+"En la cárcel conoció al copero y al panadero del faraón. Los dos tuvieron sueños, y José se los interpretó.",
+"cup_baker"
+],
+[
+"El copero volvería a su puesto. El panadero, no. Y así pasó.",
+"cup_free"
+],
+[
+"José le pidió al copero: acordate de mí.",
+"remember"
+],
+[
+"Pero el copero se olvidó. Y pasaron dos años más.",
+"forgotten"
+],
+[
+"Hasta que el faraón soñó con siete vacas gordas que salían del río... y siete vacas flacas que se las comían.",
+"cows"
+],
+[
+"Nadie en todo Egipto lo pudo explicar. Y entonces, el copero se acordó.",
+"cup_remembers"
+],
+[
+"Sacaron a José de la cárcel, lo afeitaron, le cambiaron la ropa, y lo llevaron delante del hombre más poderoso del mundo.",
+"before_pharaoh"
+],
+[
+"José dijo: No está en mí. Dios será el que responda.",
+"not_me"
+],
+[
+"Vienen siete años de abundancia, y después, siete años de hambre.",
+"seven_years"
+],
+[
+"Entonces el faraón le dio su anillo, un collar de oro, y lo puso sobre toda la tierra de Egipto.",
+"governor"
+],
+[
+"José tenía treinta años. Trece años después de aquel pozo.",
+"thirty"
+]
+]
+],
+[
+"Frente a sus hermanos",
+[
+[
+"Llegó el hambre, y alcanzó también a la tierra de Canaán.",
+"famine"
+],
+[
+"Jacob mandó a sus hijos a Egipto a comprar trigo.",
+"brothers_travel"
+],
+[
+"Y ahí estaban: los mismos hermanos que lo habían vendido, inclinados delante de él, con el rostro en tierra. Igual que en el sueño.",
+"bow"
+],
+[
+"Ellos no lo reconocieron. Pero José, sí.",
+"recognize"
+],
+[
+"Los puso a prueba. Y vio que Judá, el que había propuesto venderlo, ahora se ofrecía como esclavo en lugar de su hermano menor.",
+"judah"
+],
+[
+"José no aguantó más. Hizo salir a todos, y lloró tan fuerte que lo oyeron en el palacio.",
+"weep"
+],
+[
+"Yo soy José vuestro hermano, el que vendisteis para Egipto.",
+"reveal"
+],
+[
+"Los hermanos se quedaron helados. Tenía todo el poder para vengarse.",
+"frozen"
+],
+[
+"Pero los abrazó, y lloró con ellos.",
+"embrace"
+],
+[
+"Años después, les dijo la frase que resume toda esta historia.",
+"resume"
+],
+[
+"Génesis, capítulo cincuenta, versículo veinte.",
+"ref"
+],
+[
+"Vosotros pensasteis mal sobre mí, mas Dios lo encaminó a bien, para hacer lo que vemos hoy, para mantener en vida a mucho pueblo.",
+"verse"
+],
+[
+"Y siglos después, Dios hizo algo parecido... pero mucho más grande.",
+"bigger"
+],
+[
+"Jesús también fue rechazado por los suyos. También fue vendido por unas monedas de plata. También bajó a lo más hondo, y Dios lo levantó.",
+"jesus_parallel"
+],
+[
+"Y desde ahí, perdona y salva a los mismos que lo rechazaron.",
+"jesus_saves"
+],
+[
+"Si hoy estás en el pozo, o en la cárcel, y no entendés nada... acordate de José. Dios no se olvidó de él. Y no se olvidó de vos.",
+"final"
+]
+]
+]
+]

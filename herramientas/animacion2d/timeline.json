@@ -1,0 +1,656 @@
+[
+ {
+  "title": "El favorito",
+  "audio": "/home/claude/jose/a1.mp3",
+  "dur": 73.16898,
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 2.29,
+    "text": "Sus hermanos lo vendieron como esclavo.",
+    "scene": "hook_sold",
+    "gaps": []
+   },
+   {
+    "s": 3.38,
+    "e": 7.38,
+    "text": "Trece años después... estaban de rodillas delante de él.",
+    "scene": "hook_bow",
+    "gaps": [
+     [
+      4.79179,
+      5.31794
+     ]
+    ]
+   },
+   {
+    "s": 8.34,
+    "e": 10.14,
+    "text": "Esta es la historia de José.",
+    "scene": "title",
+    "gaps": []
+   },
+   {
+    "s": 11.04,
+    "e": 14.88,
+    "text": "José tenía diecisiete años, y sus hermanos lo odiaban.",
+    "scene": "brothers_glare",
+    "gaps": []
+   },
+   {
+    "s": 15.7,
+    "e": 21.12,
+    "text": "Su papá, Jacob, lo amaba más que a todos, y le regaló una túnica de colores.",
+    "scene": "coat",
+    "gaps": [
+     [
+      18.9221,
+      19.1734
+     ]
+    ]
+   },
+   {
+    "s": 22.1,
+    "e": 27.43,
+    "text": "Una noche, José soñó que los manojos de trigo de sus hermanos se inclinaban ante el suyo.",
+    "scene": "dream_sheaves",
+    "gaps": [
+     [
+      22.7344,
+      23.0661
+     ]
+    ]
+   },
+   {
+    "s": 28.25,
+    "e": 33.53,
+    "text": "Y otra noche, que el sol, la luna y once estrellas se inclinaban ante él.",
+    "scene": "dream_stars",
+    "gaps": [
+     [
+      29.0791,
+      29.412
+     ]
+    ]
+   },
+   {
+    "s": 34.35,
+    "e": 37.86,
+    "text": "Cuando lo contó, sus hermanos lo odiaron todavía más.",
+    "scene": "brothers_glare2",
+    "gaps": [
+     [
+      35.2243,
+      35.5139
+     ]
+    ]
+   },
+   {
+    "s": 38.82,
+    "e": 43.71,
+    "text": "Un día, Jacob lo mandó a ver a sus hermanos, que cuidaban las ovejas lejos de casa.",
+    "scene": "walk_field",
+    "gaps": []
+   },
+   {
+    "s": 44.47,
+    "e": 48.95,
+    "text": "Cuando lo vieron venir, dijeron: ahí viene el soñador. Matémoslo.",
+    "scene": "plot",
+    "gaps": [
+     [
+      46.2445,
+      46.6732
+     ],
+     [
+      47.9425,
+      48.1977
+     ]
+    ]
+   },
+   {
+    "s": 49.77,
+    "e": 54.2,
+    "text": "Rubén los frenó. Le sacaron la túnica, y lo tiraron a un pozo vacío.",
+    "scene": "pit",
+    "gaps": [
+     [
+      50.7086,
+      51.1484
+     ]
+    ]
+   },
+   {
+    "s": 55.05,
+    "e": 60.5,
+    "text": "Pasó una caravana rumbo a Egipto, y Judá dijo: ¿qué ganamos con matarlo? Vendámoslo.",
+    "scene": "caravan",
+    "gaps": [
+     [
+      57.8097,
+      58.3076
+     ],
+     [
+      59.535,
+      59.8232
+     ]
+    ]
+   },
+   {
+    "s": 61.26,
+    "e": 63.5,
+    "text": "Lo vendieron por veinte piezas de plata.",
+    "scene": "silver",
+    "gaps": []
+   },
+   {
+    "s": 64.39,
+    "e": 68.42,
+    "text": "Mancharon la túnica con sangre de un cabrito, y se la mostraron a su papá.",
+    "scene": "bloody_coat",
+    "gaps": []
+   },
+   {
+    "s": 69.18,
+    "e": 72.81,
+    "text": "Jacob lloró a su hijo... creyendo que estaba muerto.",
+    "scene": "jacob_weeps",
+    "gaps": [
+     [
+      70.7747,
+      71.4465
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Esclavo y preso",
+  "audio": "/home/claude/jose/a2.mp3",
+  "dur": 50.442449,
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 4.27,
+    "text": "En Egipto, José fue vendido a Potifar, un capitán del faraón.",
+    "scene": "egypt_market",
+    "gaps": [
+     [
+      2.63998,
+      2.96052
+     ]
+    ]
+   },
+   {
+    "s": 5.75,
+    "e": 11.19,
+    "text": "Y la Biblia repite una frase en toda esta historia: el Señor estaba con José.",
+    "scene": "with_god",
+    "gaps": [
+     [
+      8.61812,
+      9.21991
+     ]
+    ]
+   },
+   {
+    "s": 12.39,
+    "e": 16.82,
+    "text": "Todo lo que hacía prosperaba, y Potifar lo puso a cargo de toda su casa.",
+    "scene": "steward",
+    "gaps": [
+     [
+      14.0043,
+      14.2957
+     ]
+    ]
+   },
+   {
+    "s": 18.02,
+    "e": 22.86,
+    "text": "Pero la esposa de Potifar puso los ojos en él. Día tras día lo buscaba.",
+    "scene": "wife",
+    "gaps": [
+     [
+      20.6831,
+      21.1207
+     ]
+    ]
+   },
+   {
+    "s": 23.79,
+    "e": 29.5,
+    "text": "Y José le decía que no: ¿Cómo, pues, haría yo este grande mal, y pecaría contra Dios?",
+    "scene": "refuse",
+    "gaps": [
+     [
+      25.1604,
+      25.48
+     ]
+    ]
+   },
+   {
+    "s": 30.54,
+    "e": 36.53,
+    "text": "Un día ella lo agarró de la ropa. José salió corriendo, y ella se quedó con su ropa en la mano.",
+    "scene": "flee",
+    "gaps": [
+     [
+      32.5853,
+      33.0769
+     ]
+    ]
+   },
+   {
+    "s": 37.48,
+    "e": 42.69,
+    "text": "Lo acusó de mentira. Y José, que había hecho lo correcto, terminó en la cárcel.",
+    "scene": "prison",
+    "gaps": [
+     [
+      38.7302,
+      39.2214
+     ],
+     [
+      41.3756,
+      41.6547
+     ]
+    ]
+   },
+   {
+    "s": 43.68,
+    "e": 45.86,
+    "text": "Fue fiel... y le fue peor.",
+    "scene": "prison_dark",
+    "gaps": [
+     [
+      44.3814,
+      44.9837
+     ]
+    ]
+   },
+   {
+    "s": 46.86,
+    "e": 50.44,
+    "text": "Pero aun en la cárcel, el Señor estaba con José.",
+    "scene": "prison_light",
+    "gaps": [
+     [
+      48.0754,
+      48.3415
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Los sueños del faraón",
+  "audio": "/home/claude/jose/a3.mp3",
+  "dur": 67.63102,
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 7.18,
+    "text": "En la cárcel conoció al copero y al panadero del faraón. Los dos tuvieron sueños, y José se los interpretó.",
+    "scene": "cup_baker",
+    "gaps": [
+     [
+      3.32329,
+      3.87964
+     ],
+     [
+      5.33383,
+      5.65565
+     ]
+    ]
+   },
+   {
+    "s": 8.35,
+    "e": 13.11,
+    "text": "El copero volvería a su puesto. El panadero, no. Y así pasó.",
+    "scene": "cup_free",
+    "gaps": [
+     [
+      10.0836,
+      10.5514
+     ],
+     [
+      11.8181,
+      12.3327
+     ]
+    ]
+   },
+   {
+    "s": 14.41,
+    "e": 17.19,
+    "text": "José le pidió al copero: acordate de mí.",
+    "scene": "remember",
+    "gaps": [
+     [
+      15.7141,
+      16.1346
+     ]
+    ]
+   },
+   {
+    "s": 18.34,
+    "e": 21.96,
+    "text": "Pero el copero se olvidó. Y pasaron dos años más.",
+    "scene": "forgotten",
+    "gaps": [
+     [
+      19.6075,
+      20.0858
+     ]
+    ]
+   },
+   {
+    "s": 23.24,
+    "e": 29.66,
+    "text": "Hasta que el faraón soñó con siete vacas gordas que salían del río... y siete vacas flacas que se las comían.",
+    "scene": "cows",
+    "gaps": [
+     [
+      26.9925,
+      27.463
+     ]
+    ]
+   },
+   {
+    "s": 30.75,
+    "e": 35.84,
+    "text": "Nadie en todo Egipto lo pudo explicar. Y entonces, el copero se acordó.",
+    "scene": "cup_remembers",
+    "gaps": [
+     [
+      33.3109,
+      33.7821
+     ]
+    ]
+   },
+   {
+    "s": 37.05,
+    "e": 44.4,
+    "text": "Sacaron a José de la cárcel, lo afeitaron, le cambiaron la ropa, y lo llevaron delante del hombre más poderoso del mundo.",
+    "scene": "before_pharaoh",
+    "gaps": []
+   },
+   {
+    "s": 45.56,
+    "e": 49.62,
+    "text": "José dijo: No está en mí. Dios será el que responda.",
+    "scene": "not_me",
+    "gaps": [
+     [
+      46.2664,
+      46.7966
+     ],
+     [
+      47.635,
+      48.0257
+     ]
+    ]
+   },
+   {
+    "s": 50.78,
+    "e": 55.13,
+    "text": "Vienen siete años de abundancia, y después, siete años de hambre.",
+    "scene": "seven_years",
+    "gaps": [
+     [
+      52.6737,
+      52.9818
+     ]
+    ]
+   },
+   {
+    "s": 56.29,
+    "e": 62.13,
+    "text": "Entonces el faraón le dio su anillo, un collar de oro, y lo puso sobre toda la tierra de Egipto.",
+    "scene": "governor",
+    "gaps": [
+     [
+      58.225,
+      58.5854
+     ]
+    ]
+   },
+   {
+    "s": 63.24,
+    "e": 67.33,
+    "text": "José tenía treinta años. Trece años después de aquel pozo.",
+    "scene": "thirty",
+    "gaps": [
+     [
+      65.0396,
+      65.3328
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Frente a sus hermanos",
+  "audio": "/home/claude/jose/a4.mp3",
+  "dur": 97.880816,
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 3.5,
+    "text": "Llegó el hambre, y alcanzó también a la tierra de Canaán.",
+    "scene": "famine",
+    "gaps": [
+     [
+      0.946372,
+      1.30311
+     ]
+    ]
+   },
+   {
+    "s": 4.77,
+    "e": 7.47,
+    "text": "Jacob mandó a sus hijos a Egipto a comprar trigo.",
+    "scene": "brothers_travel",
+    "gaps": []
+   },
+   {
+    "s": 8.42,
+    "e": 16.95,
+    "text": "Y ahí estaban: los mismos hermanos que lo habían vendido, inclinados delante de él, con el rostro en tierra. Igual que en el sueño.",
+    "scene": "bow",
+    "gaps": [
+     [
+      9.24975,
+      9.75204
+     ],
+     [
+      12.0593,
+      12.374
+     ],
+     [
+      15.4425,
+      15.8956
+     ]
+    ]
+   },
+   {
+    "s": 17.88,
+    "e": 21.26,
+    "text": "Ellos no lo reconocieron. Pero José, sí.",
+    "scene": "recognize",
+    "gaps": [
+     [
+      19.475,
+      20.0252
+     ],
+     [
+      20.6575,
+      20.968
+     ]
+    ]
+   },
+   {
+    "s": 22.17,
+    "e": 29.7,
+    "text": "Los puso a prueba. Y vio que Judá, el que había propuesto venderlo, ahora se ofrecía como esclavo en lugar de su hermano menor.",
+    "scene": "judah",
+    "gaps": [
+     [
+      23.0981,
+      23.4011
+     ]
+    ]
+   },
+   {
+    "s": 30.66,
+    "e": 36.29,
+    "text": "José no aguantó más. Hizo salir a todos, y lloró tan fuerte que lo oyeron en el palacio.",
+    "scene": "weep",
+    "gaps": [
+     [
+      32.0366,
+      32.3919
+     ]
+    ]
+   },
+   {
+    "s": 37.16,
+    "e": 40.91,
+    "text": "Yo soy José vuestro hermano, el que vendisteis para Egipto.",
+    "scene": "reveal",
+    "gaps": [
+     [
+      38.8964,
+      39.2063
+     ]
+    ]
+   },
+   {
+    "s": 41.87,
+    "e": 46.36,
+    "text": "Los hermanos se quedaron helados. Tenía todo el poder para vengarse.",
+    "scene": "frozen",
+    "gaps": [
+     [
+      43.8872,
+      44.341
+     ]
+    ]
+   },
+   {
+    "s": 47.22,
+    "e": 49.49,
+    "text": "Pero los abrazó, y lloró con ellos.",
+    "scene": "embrace",
+    "gaps": [
+     [
+      48.1297,
+      48.4849
+     ]
+    ]
+   },
+   {
+    "s": 50.41,
+    "e": 54.13,
+    "text": "Años después, les dijo la frase que resume toda esta historia.",
+    "scene": "resume",
+    "gaps": []
+   },
+   {
+    "s": 54.79,
+    "e": 57.68,
+    "text": "Génesis, capítulo cincuenta, versículo veinte.",
+    "scene": "ref",
+    "gaps": []
+   },
+   {
+    "s": 58.49,
+    "e": 66.88,
+    "text": "Vosotros pensasteis mal sobre mí, mas Dios lo encaminó a bien, para hacer lo que vemos hoy, para mantener en vida a mucho pueblo.",
+    "scene": "verse",
+    "gaps": [
+     [
+      60.5377,
+      61.0136
+     ],
+     [
+      62.5898,
+      63.0333
+     ],
+     [
+      64.4095,
+      64.7898
+     ]
+    ]
+   },
+   {
+    "s": 67.86,
+    "e": 72.6,
+    "text": "Y siglos después, Dios hizo algo parecido... pero mucho más grande.",
+    "scene": "bigger",
+    "gaps": [
+     [
+      68.9331,
+      69.2309
+     ],
+     [
+      70.6413,
+      71.312
+     ]
+    ]
+   },
+   {
+    "s": 73.54,
+    "e": 82.43,
+    "text": "Jesús también fue rechazado por los suyos. También fue vendido por unas monedas de plata. También bajó a lo más hondo, y Dios lo levantó.",
+    "scene": "jesus_parallel",
+    "gaps": [
+     [
+      75.8457,
+      76.348
+     ],
+     [
+      78.7458,
+      79.3025
+     ],
+     [
+      81.0114,
+      81.3517
+     ]
+    ]
+   },
+   {
+    "s": 83.37,
+    "e": 87.43,
+    "text": "Y desde ahí, perdona y salva a los mismos que lo rechazaron.",
+    "scene": "jesus_saves",
+    "gaps": [
+     [
+      84.0471,
+      84.5021
+     ]
+    ]
+   },
+   {
+    "s": 88.39,
+    "e": 97.88,
+    "text": "Si hoy estás en el pozo, o en la cárcel, y no entendés nada... acordate de José. Dios no se olvidó de él. Y no se olvidó de vos.",
+    "scene": "final",
+    "gaps": [
+     [
+      92.0229,
+      92.6632
+     ],
+     [
+      93.7819,
+      94.4726
+     ],
+     [
+      95.9418,
+      96.4855
+     ]
+    ]
+   }
+  ]
+ }
+]
