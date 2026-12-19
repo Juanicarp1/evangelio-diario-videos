@@ -34,7 +34,7 @@ Las rutas están fijas a `/home/claude/jose` y `/home/claude/w2`. En una máquin
 
 ## Reglas de estilo aprendidas
 - Gancho en el primer segundo; palabra roja gigante; cartel amarillo con segundo gancho.
-- Lo importante entre y=430 y y=800 del escenario (zona segura vertical); nada pegado arriba/abajo.
+- Zona segura: título en y=300 (no más arriba, Instagram recorta a 4:5), textos de 880 px de ancho máximo, subtítulos hasta y≈1550.
 - Pendiente: primer cuadro = portada limpia (sin subtítulo a medias).
 - Sin chicos en peligro ni violencia (YouTube lo frena). No afirmar lo que la Biblia no dice.
 - Máx. 5 hashtags. 1–2 videos por día por red.

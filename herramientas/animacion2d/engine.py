@@ -18,13 +18,13 @@ def banner(l1, l2):
     im = Image.new('RGBA', (1080, 360), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rectangle((0, 0, 1080, 330), fill=(32, 22, 58, 240))
     for y in range(330, 360): d.line([(0, y), (1080, y)], fill=(32, 22, 58, int(240 * (360 - y) / 30)))
-    f1 = fit_font(d, l1, 1000, 66); w = d.textlength(l1, font=f1); d.text(((1080 - w) / 2, 22), l1, font=f1, fill=(255, 255, 255))
-    f2 = fit_font(d, l2, 1010, 165); w = d.textlength(l2, font=f2)
+    f1 = fit_font(d, l1, 880, 62); w = d.textlength(l1, font=f1); d.text(((1080 - w) / 2, 22), l1, font=f1, fill=(255, 255, 255))
+    f2 = fit_font(d, l2, 880, 150); w = d.textlength(l2, font=f2)
     d.text(((1080 - w) / 2, 98 + (165 - f2.size) // 2), l2, font=f2, fill=(235, 45, 45), stroke_width=4, stroke_fill=(90, 10, 10))
     return RD.to_pm(im)
 
 def sticker(txt_):
-    d0 = ImageDraw.Draw(Image.new('RGBA', (10, 10))); f = fit_font(d0, txt_, 900, 58); w = int(d0.textlength(txt_, font=f))
+    d0 = ImageDraw.Draw(Image.new('RGBA', (10, 10))); f = fit_font(d0, txt_, 820, 56); w = int(d0.textlength(txt_, font=f))
     im = Image.new('RGBA', (w + 80, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((6, 10, w + 74, 110), 18, fill=(20, 15, 10, 255)); d.rounded_rectangle((0, 4, w + 68, 104), 18, fill=(255, 214, 40, 255))
     d.text((34, 14), txt_, font=f, fill=(25, 20, 10))
@@ -173,7 +173,7 @@ def build(cfg):
             RD.comp(fr, tb, 40, 520, k); return fr
         st, i = RD.stage_at(0, min(t, dur + 0.4), t)
         fr = make_vz(st)
-        RD.comp(fr, BAN, 0, 200, 1.0)
+        RD.comp(fr, BAN, 0, 300, 1.0)
         cover = t < 0.15
         for pm, a, b in ([] if cover else STK):
             a0 = T['segs'][a]['s']; a1 = T['segs'][b]['e']
@@ -186,7 +186,7 @@ def build(cfg):
             if j < i and t > T['segs'][i]['s'] - 0.1: continue
             if sg['s'] - 0.1 <= t <= sg['e'] + 0.5:
                 a = min(1, (sg['e'] + 0.5 - t) / 0.3)
-                pv = RD.caption_img(sg, t, 940, 64); RD.comp(fr, pv, (1080 - pv.shape[1]) // 2, 1290, a)
+                pv = RD.caption_img(sg, t, 860, 62); RD.comp(fr, pv, (1080 - pv.shape[1]) // 2, 1290, a)
                 if sg['scene'] == cfg['verse_scene']:
                     lab = RD.text_block([(cfg['verse_label'] + " · RV1909", 50, RD.GOLD)], 900, 'vl' + cfg['id']); RD.comp(fr, lab, 90, 1205, a)
         return fr
