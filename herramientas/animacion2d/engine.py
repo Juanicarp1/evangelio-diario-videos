@@ -174,12 +174,13 @@ def build(cfg):
         st, i = RD.stage_at(0, min(t, dur + 0.4), t)
         fr = make_vz(st)
         RD.comp(fr, BAN, 0, 200, 1.0)
-        for pm, a, b in STK:
+        cover = t < 0.15
+        for pm, a, b in ([] if cover else STK):
             a0 = T['segs'][a]['s']; a1 = T['segs'][b]['e']
             if a0 - 0.1 <= t <= a1 + 0.3:
                 pop = min(1, (t - a0 + 0.1) / 0.15); al = min(1, (a1 + 0.3 - t) / 0.25)
                 RD.comp(fr, pm, (1080 - pm.shape[1]) // 2, 1150 - int(20 * (1 - pop)), al * pop)
-        for j in (i - 1, i):
+        for j in ([] if cover else (i - 1, i)):
             if j < 0: continue
             sg = T['segs'][j]
             if j < i and t > T['segs'][i]['s'] - 0.1: continue
