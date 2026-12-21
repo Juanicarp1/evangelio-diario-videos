@@ -5,7 +5,7 @@ def maria(c, x, **kw): return person(c, x, kw.pop('y', GY + 30), kw.pop('s', 1.0
 def m_hook(c, lt, d, t):
     sky(c, 'dusk', t); hills(c, (0.55, 0.42, 0.30), GY - 30, 50, 1.1, 0.4); land(c, 'desert')
     maria(c, CX, face=1, head_down=0.4)
-    tag(c, "PROSTITUTA", CX, 590, ramp(lt, 0.3, 0.3), 44); redx(c, CX, 575, 150, ramp(lt, 1.6, 0.5))
+    tag(c, "EL RUMOR", CX, 590, ramp(lt, 0.3, 0.3), 44); redx(c, CX, 575, 150, ramp(lt, 1.6, 0.5))
 def m_sermon(c, lt, d, t):
     sky(c, 'night', t); land(c, 'night')
     c.set_source_rgb(0.30, 0.24, 0.20); c.rectangle(700, GY - 80, 200, 80); c.fill()
@@ -46,7 +46,7 @@ def m_verse(c, lt, d, t):
 def m_end(c, lt, d, t):
     sky(c, 'dawn', t); sun(c, CX, 560, 60); rays(c, CX, 560, 18, 1100, 0.22, t); land(c, 'green')
     maria(c, CX, face=1, glow=0.6, arms=((2.4, 0.2), (-2.4, -0.2)))
-CFG = dict(id='v14', out='14 Maria Magdalena NO era prostituta.mp4', audio='v14.mp3', title=("La Biblia NUNCA dice que María Magdalena era…", "¿PROSTITUTA?"),
+CFG = dict(id='v14', out="14 Maria Magdalena NO era lo que te contaron.mp4", audio='v14.mp3', title=("Lo que NUNCA te contaron de…", "MARÍA MAGDALENA"),
   stickers=[("¿de dónde salió?", 1, 1)], verse_label="Juan 20:16",
   segs=[("Te contaron que María Magdalena era una prostituta… pero la Biblia nunca lo dice.", 'm_hook'),
         ("Esa idea apareció casi seiscientos años después, en un sermón.", 'm_sermon'),
