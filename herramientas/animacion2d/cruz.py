@@ -2,8 +2,8 @@
 import base64, json, sys, wave, urllib.request
 KEY = open('/root/.secrets/gemini_key').read().strip()
 MODELS = ['gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']
-def tts(text, out, style='Friendly: cálido y cercano, como un narrador amigable de historias bíblicas, en español latinoamericano', voice='Cruz'):
-    body = {"contents": [{"parts": [{"text": f"{style}. Decí lo siguiente:\n{text}"}]}],
+def tts(text, out, style=None, voice='Cruz'):
+    body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     last = None
     for m in MODELS:

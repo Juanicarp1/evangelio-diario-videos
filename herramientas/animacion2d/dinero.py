@@ -5,6 +5,9 @@ def pile(c, x, y, n, t, a=1.0): coins(c, x, y, n, t, a)
 def d_hook(c, lt, d, t):
     sky(c, 'day', t); land(c, 'green')
     pile(c, CX, GY - 10, 28, t)
+    for k in range(10):
+        y = (lt * 900 + k * 137) % 520 + 460; x = 660 + (k * 97) % 600
+        c.set_source_rgba(1, 0.85, 0.3, 0.9); c.arc(x, y, 14, 0, 6.283); c.fill()
     tag(c, "«EL DINERO ES LA RAÍZ»", CX, 590, ramp(lt, 0.3, 0.3), 36); redx(c, CX, 578, 170, ramp(lt, d * 0.7, 0.5))
 def d_quote(c, lt, d, t):
     sky(c, 'dusk', t); land(c, 'desert')
@@ -51,6 +54,11 @@ CFG = dict(id='v15', out='15 El dinero NO es la raiz de todos los males.mp4', au
   stickers=[("¿y entonces qué dice?", 2, 2)], verse_label="1 Timoteo 6:10",
   segs=SEGS, scenes=dict(d_hook=d_hook, d_quote=d_quote, d_paul=d_paul, d_ref=d_verse, d_verse=d_verse, d_heart=d_heart, d_slave=d_slave, d_end=d_end), verse_scene='d_verse',
   tl='/home/claude/jose/v15_t.json')
+def voice_cruz():
+    import prep_short as P
+    sys.path.insert(0, '/home/claude/jose'); from cruz import tts
+    tts(' <short pause> '.join(t.replace('«','').replace('»','') for t, _ in SEGS), '/home/claude/jose/v15_cruz.wav')
+    P.prep('/home/claude/jose/v15_cruz.wav', SEGS, CFG['tl'], '/home/claude/jose/v15_fast.mp3', SP=1.04, PAUSE=0.30)
 def voice():
     parts, segs, t = [], [], 0.0
     for i, (txt, sc) in enumerate(SEGS):
@@ -65,6 +73,7 @@ def voice():
 if __name__ == '__main__':
     m = sys.argv[1]
     if m == 'prep': voice()
+    elif m == 'cruz': voice_cruz()
     elif m == 'test':
         T = json.load(open(CFG['tl'])); test(CFG, [0.0] + [round((s['s'] + s['e']) / 2 + 0.3, 2) for s in T['segs']])
     else: render(CFG)
