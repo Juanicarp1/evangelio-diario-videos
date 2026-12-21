@@ -1,5 +1,6 @@
 # Voz Cruz (Gemini TTS, plan gratis). Uso: python3 cruz.py "texto" salida.wav [estilo]
 import base64, json, sys, wave, urllib.request
+sys.path.insert(0, '/home/claude/jose')
 KEY = open('/root/.secrets/gemini_key').read().strip()
 MODELS = ['gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']
 def tts(text, out, style=None, voice='Cruz'):
@@ -15,6 +16,7 @@ def tts(text, out, style=None, voice='Cruz'):
             last = f'{m}: {e.code} {e.read()[:300]}'; print(last, file=sys.stderr); continue
         pcm = base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data'])
         with wave.open(out, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+        import clean_tail; clean_tail.clean(out, out)
         print('ok', m, out); return
     raise SystemExit(last)
 if __name__ == '__main__': tts(sys.argv[1], sys.argv[2], *sys.argv[3:4])
