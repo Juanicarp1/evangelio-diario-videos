@@ -27,7 +27,27 @@ VIDS = {
          ("La estrella se detiene sobre una casa en Belén.", 'magos_casa'),
          ("Y ahí está. Un niño. Y nosotros, que trajimos oro… caemos de rodillas.", 'magos_casa'),
          ("Viajamos para ver a un rey. Encontramos a Dios hecho hombre.", 'magos_casa')], verse_scene='magos_v'),
+ 'pan': dict(id='v21', out='21 Casa del pan.mp4', title=("Jesús nació en un pueblo que se llama…", "CASA DEL PAN"), verse_label="Juan 6:35", stickers=[("¿sabías?", 0, 1)],
+   segs=[("¿Sabías que Jesús nació en un pueblo que se llama… casa del pan?", 'noche_belen'),
+         ("Belén, en hebreo, significa exactamente eso: casa del pan.", 'belen'),
+         ("Y cuando nació, lo acostaron en un pesebre… el lugar donde comen los animales.", 'pesebre'),
+         ("No es casualidad.", 'pesebre_luz'),
+         ("Años después, Jesús dijo: «Yo soy el pan de vida: el que a mí viene, nunca tendrá hambre».", 'pverso'),
+         ("Dios puso el Pan de vida en un comedero… para que cualquiera pudiera acercarse.", 'pesebre_luz')], verse_scene='__v'),
 }
+
+def loaf(c, x, y, s=1.0):
+    c.set_source_rgb(0.80, 0.55, 0.25); c.save(); c.translate(x, y); c.scale(1.6 * s, 0.9 * s); c.arc(0, 0, 40, 3.14, 6.283); c.restore(); c.fill()
+    c.set_source_rgba(0.55, 0.33, 0.12, 0.8); c.set_line_width(4)
+    for k in (-1, 0, 1): c.move_to(x + k * 22 * s - 8 * s, y - 28 * s); c.line_to(x + k * 22 * s + 8 * s, y - 12 * s); c.stroke()
+def p_belen(c, lt, d, t):
+    V.S_belen(c, lt, d, t)
+    k = ramp(lt, 0.4, 0.4)
+    for i, x in enumerate((790, 960, 1130)):
+        if k > 0: c.save(); c.translate(0, (1 - k) * 40); loaf(c, x, 770, 1.7); c.restore()
+    tag(c, "BELÉN = CASA DEL PAN", CX, 520, ramp(lt, 1.0, 0.4), 44)
+def p_verso(c, lt, d, t):
+    V.S_pesebre_luz(c, lt, d, t); tag(c, "«YO SOY EL PAN DE VIDA»", CX, 520, ramp(lt, 0.8, 0.4), 40)
 
 MAG = [(0.55, 0.2, 0.3), (0.2, 0.3, 0.55), (0.3, 0.5, 0.35)]
 def m_viaje(c, lt, d, t, k=1.0):
@@ -48,7 +68,7 @@ SCX = dict(magos=m_viaje, magos_n=m_noche, magos_v=m_viaje, magos_casa=m_casa)
 def cfg(k):
     v = VIDS[k]
     return dict(id=v['id'], out=v['out'], audio=v['id'] + '.wav', title=v['title'], stickers=v['stickers'], verse_label=v['verse_label'],
-                segs=v['segs'], scenes=(SCX if k == 'mago' else {}), verse_scene=v['verse_scene'],
+                segs=v['segs'], scenes=(SCX if k == 'mago' else dict(belen=p_belen, pverso=p_verso) if k == 'pan' else {}), verse_scene=v['verse_scene'],
                 tl=f"/home/claude/jose/{v['id']}_t.json", cta_audio='/home/claude/navidad/cta.wav')
 if __name__ == '__main__':
     k, m = sys.argv[1], sys.argv[2]; C = cfg(k)
