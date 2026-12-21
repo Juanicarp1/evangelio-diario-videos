@@ -201,7 +201,7 @@ def render(cfg):
     out = '/home/claude/jose/out8/' + cfg['out']
     os.makedirs('/home/claude/jose/out8', exist_ok=True)
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", "30", "-i", "-",
-                          "-i", T['audio'], "-i", "/home/claude/w2/cta.mp3", "-filter_complex",
+                          "-i", T['audio'], "-i", cfg.get("cta_audio", "/home/claude/w2/cta.mp3"), "-filter_complex",
                           f"[1:a]aresample=44100[a0];[2:a]aresample=44100,adelay={int((CTA_AT+0.3)*1000)}|{int((CTA_AT+0.3)*1000)}[a1];[a0][a1]amix=inputs=2:normalize=0,apad[aout]",
                           "-map", "0:v", "-map", "[aout]", "-t", f"{TOTAL:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "160k", out + ".tmp.mp4"], stdin=subprocess.PIPE)
