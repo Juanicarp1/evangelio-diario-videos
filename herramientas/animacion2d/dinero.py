@@ -55,7 +55,7 @@ def voice():
     parts, segs, t = [], [], 0.0
     for i, (txt, sc) in enumerate(SEGS):
         f = f'/home/claude/jose/v15_{i}.mp3'
-        SP.run(['python3', '/home/claude/jose/tomas.py', txt.replace('«', '').replace('»', ''), f, '+6%'], check=True)
+        SP.run(['python3', '/home/claude/jose/tomas.py', txt.replace('«', '').replace('»', ''), f, '+4%'], check=True)
         dur = float(SP.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
         segs.append(dict(s=t, e=t + dur, text=txt, scene=sc, gaps=[])); parts.append(f); t += dur + 0.30
     fc = ''.join(f'[{i}:a]apad=pad_dur=0.30[a{i}];' for i in range(len(parts))) + ''.join(f'[a{i}]' for i in range(len(parts))) + f'concat=n={len(parts)}:v=0:a=1[o]'
